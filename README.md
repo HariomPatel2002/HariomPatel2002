@@ -26,10 +26,10 @@
 const hariom = {
   role:        "Full Stack Engineer",
   location:    "Indore, India 🇮🇳",
-  experience:  "1.8 years",
-  stack:       ["React.js", "Angular", "TypeScript", "Node.js", "Express.js", "FastAPI", "MongoDB", "Sequelize ORM"],
+  experience:  "2 years",
+  stack:       ["React.js","Next.js", "Angular", "TypeScript", "Node.js", "Express.js", "FastAPI", "MongoDB", "Sequelize ORM"],
   currentWork: "Building cloud-native microservices @Ideal IT Techno",
-  learning:    ["Next.js", "AWS", "System Design"],
+  learning:    ["AWS", "System Design"],
   openTo:      ["Collaborations", "Freelance Projects", "Open Source"],
   contact:     "patelhariom700025@gmail.com",
 };
@@ -37,7 +37,7 @@ const hariom = {
 
 - 🔭 Currently building **cloud-native microservices** with Serverless Framework & AWS Lambda
 - 🌱 Deepening skills in **Next.js, System Design & AWS architecture**
-- 💼 1.5+ year of professional experience across **MERN stack & REST API development**
+- 💼 1.8+ year of professional experience across **MERN stack & REST API development**
 - 🔐 Experienced with **Keycloak, JWT, Stripe, PayPal, SendGrid** integrations
 - 🧠 Passionate about clean code, scalable architecture, and developer experience
 - ⚡ Fun fact: I can debug a backend issue faster than I can brew coffee ☕
